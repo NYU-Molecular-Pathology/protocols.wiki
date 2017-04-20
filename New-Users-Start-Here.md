@@ -12,7 +12,11 @@ https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Setting_Up
 
 If you are using Windows, you can log into the cluster over [ssh](https://en.wikipedia.org/wiki/Secure_Shell) using [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). 
 
-If you are using OS X (macOS), you can use the built-in Terminal app with `ssh`. 
+If you are using OS X (macOS), you can use the built-in Terminal app with `ssh`, using the following command:
+
+```bash
+ssh <your_username_here>@phoenix.med.nyu.edu
+```
 
 <img width="698" alt="screen shot 2017-04-20 at 2 02 54 pm" src="https://cloud.githubusercontent.com/assets/10505524/25245388/39db4538-25d2-11e7-802c-b28445746adb.png">
 
