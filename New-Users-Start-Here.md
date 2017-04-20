@@ -1,1 +1,7 @@
-...
+You will first need to have an account on the NYULMC HPC cluster as per the instructions here: 
+
+https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Setting_Up 
+
+If you are using Windows, you can log into the cluster over [ssh](https://en.wikipedia.org/wiki/Secure_Shell) using [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). 
+
+You should also be familiar with accessing the phoenix server from your system using either Terminal (Mac/Linux) or PuTTY (Windows).
