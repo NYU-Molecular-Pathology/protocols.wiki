@@ -2,7 +2,7 @@ Next-Gen Sequencing outputs raw base call files (.bcl) for each lane in the flow
 
 # Setup
 
-If you don't already have an HPC account, refer to the [New User's Page](New-Users-Start-Here.md).
+If you don't already have an HPC account, refer to the [[New User's Page|New-Users-Start-Here]].
 
 You will first need to have an account on the NYULMC HPC cluster as per the instructions here: 
 
