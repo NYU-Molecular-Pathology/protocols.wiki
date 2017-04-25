@@ -1,5 +1,3 @@
-Welcome to the clinical-protocols wiki!
-
 # Locations:
 
 The parent directory for clinical files
@@ -32,3 +30,4 @@ Directory for scripts:
 ```bash
 /ifs/data/molecpathlab/scripts/
 ```
+
