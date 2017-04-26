@@ -28,7 +28,7 @@ For example:
 /ifs/data/molecpathlab/scripts/start_NGS580_WES_analysis.sh NS17-03
 ```
 
-This will run the Whole Exome Sequencing pipeline on the run.
+This will run the Whole Exome Sequencing pipeline on the run. Please wait (several minutes) while the pipeline submits all sample jobs to the compute cluster. 
 
 # Downstream Analysis
 
