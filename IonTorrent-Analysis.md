@@ -39,6 +39,21 @@ code/run_samplesheet.py samplesheets/IT17-18.tsv -aq
 code/run_samplesheet.py samplesheets/IT17-18.tsv -pq
 ```
 
+### Manual Method
+If you don't want to use a samplesheet to run the analysis, you can run each step yourself by calling the desired scripts, followed by the ID's of the analyses to be run. 
+
+## Review the Output
+
+The analysis report(s) should be manually reviewed; use a desktop program such as CyberDuck for this
+
+<img width="500" alt="screen shot 2017-04-26 at 4 54 32 pm" src="https://cloud.githubusercontent.com/assets/10505524/25456534/26899dd0-2aa1-11e7-94a3-0ecf33bcbba0.png">
+
+Currently, only the `overview_report.html` is used. 
+
+Some things to look for in the report:
+- make sure that the number of variants present in the variant table matches the number of IGV snapshot entires (compare the table row numbers with the Table of Contents section numbers)
+- make sure the IGV snapshots loaded BAM files match the given sample (read the little tiny filename on the left side of the image)
+- if a control is included on the lower panel of the IGV snapshot, make sure it is from the correct pair of analysis runs
 
 
 -----
