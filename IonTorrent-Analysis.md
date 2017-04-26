@@ -55,6 +55,11 @@ Some things to look for in the report:
 - make sure the IGV snapshots loaded BAM files match the given sample (read the little tiny filename on the left side of the image)
 - if a control is included on the lower panel of the IGV snapshot, make sure it is from the correct pair of analysis runs
 
+If everything looks good, then mail the results:
+
+```
+code/mail_analysis_report.sh Auto_user_SN2-269-IT17-18-1_325_353 Auto_user_SN2-270-IT17-18-2_326_354
+```
 
 -----
 
