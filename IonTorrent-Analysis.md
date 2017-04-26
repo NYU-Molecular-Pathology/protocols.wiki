@@ -44,4 +44,4 @@ code/run_samplesheet.py samplesheets/IT17-18.tsv -pq
 -----
 
 
-[Usage instructions are also found [here](https://github.com/NYU-Molecular-Pathology/reportIT)]
+[Full reporting pipeline documentation is found [here](https://github.com/NYU-Molecular-Pathology/reportIT)]
