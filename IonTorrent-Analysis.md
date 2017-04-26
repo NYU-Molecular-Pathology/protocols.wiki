@@ -24,7 +24,7 @@ $ cat samplesheets/IT17-18.tsv
 Auto_user_SN2-269-IT17-18-1_325_353	Auto_user_SN2-270-IT17-18-2_326_354
 ```
 
-To run the sample sheet, you would next do the following:
+To run the sample sheet, you would next do the following, replacing `samplesheets/IT17-18.tsv` with the path to your sample sheet file:
 
 - download the files for the analyses
 ```
