@@ -45,4 +45,5 @@ code/run_samplesheet.py samplesheets/IT17-18.tsv -pq
 
 # Notes
 File download steps are always run in the current terminal session and may take several minutes to complete. Output messages may not immediately be visible. As such, it is a good idea to run in `screen`, or be sure that you do not terminate the current session or process while the download is running. 
+-----
 [Full reporting pipeline documentation is found [here](https://github.com/NYU-Molecular-Pathology/reportIT)]
