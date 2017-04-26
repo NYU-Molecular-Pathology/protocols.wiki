@@ -64,7 +64,7 @@ Use this scripted workflow. Run this in a `screen`.
 project_ID="NS17-03"
 
 # directory we are going to mount with BaseMount; create it and mount it!
-basepace_dir="~/BaseSpace"
+basepace_dir="$HOME/BaseSpace"
 mkdir -p "$basepace_dir"
 basemount "${basepace_dir}/"
 
