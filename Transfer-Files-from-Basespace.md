@@ -68,7 +68,7 @@ basepace_dir="$HOME/BaseSpace"
 mkdir -p "$basepace_dir"
 basemount "${basepace_dir}/"
 
-/ifs/data/molecpathlab/scripts/transfer_BaseSpace_to_quicksilver.sh "$ProjectID" "$basepace_dir"
+/ifs/data/molecpathlab/scripts/transfer_BaseSpace_to_quicksilver.sh "$project_ID" "$basepace_dir"
 
 # unmount your BaseSpace directory when finished
 basemount --unmount "${basepace_dir}/"
