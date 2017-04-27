@@ -1,3 +1,22 @@
+# Synopsis
+
+```
+# directory we are going to mount with BaseMount; create it and mount it!
+basepace_dir="$HOME/BaseSpace"
+mkdir -p "$basepace_dir"
+basemount "${basepace_dir}/"
+
+# ID of the project we are interested in
+project_ID="NS17-03"
+
+# run the transfer script
+/ifs/data/molecpathlab/scripts/transfer_BaseSpace_to_quicksilver.sh "$project_ID" "$basepace_dir"
+
+# unmount your BaseSpace directory when finished
+basemount --unmount "${basepace_dir}/"
+
+```
+
 # Transfer Files from Basespace
 
 This workflow will show you how to mount your BaseSpace account on the HPC server so you can copy files (Projects and Runs) from your BaseSpace account to the server storage for processing. 
@@ -62,11 +81,6 @@ Use this scripted workflow. Run this in a `screen`.
 ```{r, engine='bash'}
 # ID of the project we are interested in
 project_ID="NS17-03"
-
-# directory we are going to mount with BaseMount; create it and mount it!
-basepace_dir="$HOME/BaseSpace"
-mkdir -p "$basepace_dir"
-basemount "${basepace_dir}/"
 
 /ifs/data/molecpathlab/scripts/transfer_BaseSpace_to_quicksilver.sh "$project_ID" "$basepace_dir"
 
