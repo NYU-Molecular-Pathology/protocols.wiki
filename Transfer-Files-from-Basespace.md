@@ -16,8 +16,8 @@ Before you start:
 BaseMount is already installed on the phoenix server. You just need to create and mount a directory to load the files into 
 
 ```{r, engine='bash'}
-project_dir="/ifs/home/kellys04/projects/Clinical_580_gene_panel"
-basepace_dir="${project_dir}/BaseSpace"
+# directory we are going to mount with BaseMount; create it and mount it!
+basepace_dir="$HOME/BaseSpace"
 mkdir -p "$basepace_dir"
 basemount "${basepace_dir}/"
 ```
