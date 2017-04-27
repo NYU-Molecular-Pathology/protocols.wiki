@@ -27,3 +27,7 @@ ssh <your_username_here>@phoenix.med.nyu.edu
 Assuming you've already got your [HPC account set up](https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Setting_Up), you should set up your [CyberDuck](https://cyberduck.io/?l=en) with a bookmark to phoenix. This will make it easier for you to access files on the server. It should look like this:
 
 <img width="642" alt="screen shot 2017-03-25 at 5 36 15 pm" src="https://cloud.githubusercontent.com/assets/10505524/24327685/b740cea8-11a5-11e7-981c-ca0331f10d03.png">
+
+------
+
+Some more downloads for commonly used desktop software can be found [here](https://github.com/stevekm/useful-bins).
