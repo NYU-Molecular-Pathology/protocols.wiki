@@ -76,9 +76,7 @@ Should look like this:
 
 # Copy the Files
 
-Its strongly advised to run this from within `screen` on the server. 
-
-Use this scripted workflow. Run this in a `screen`.
+This step might take a while, so its advised to run this from within `screen` on the server. Otherwise, be sure not to close the terminal while the script runs, or kill the running process.
 
 ```{r, engine='bash'}
 # ID of the project we are interested in
@@ -90,41 +88,6 @@ project_ID="NS17-03"
 basemount --unmount "${basepace_dir}/"
 
 ```
-
-An old way that you shouldn't use anymore:
-----
-Make a list of the fastq files to get for the Project you want, and copy them with `rsync` to the sequencer directory.
-
-Since we want to preserve the directory structure from BaseSpace, using the Project ID as the parent directory, we will first assemble a list of the fastq files to be copied with relative paths. Then we will run `rsync` from within the mounted BaseSpace directory to copy the files. 
-
-```{r, engine='bash'}
-sequencer_dir="/ifs/data/molecpathlab/quicksilver"
-
-basepace_dir="/ifs/home/kellys04/projects/Clinical_580_gene_panel/BaseSpace"
-basepace_projects="/ifs/home/kellys04/projects/Clinical_580_gene_panel/BaseSpace/Projects"
-files_list_dir="/ifs/home/kellys04/projects/Clinical_580_gene_panel/BaseSpace_files_lists"; mkdir -p "$files_list_dir"
-
-project_ID="NS17-02"
-project_files_list="${files_list_dir}/${project_ID}.txt"
-
-
-(
-cd "${basepace_projects}"
-
-# make list of fastq files for the run; preserve the 
-find "${basepace_projects}/${project_ID}" -name "*.fastq.gz" | sed -e "s|${basepace_projects}/||g" > "$project_files_list"
-
-printf "\nFiles to be copied:\n\n"
-cat "$project_files_list"
-
-# transfer the files
-rsync --progress -vRt --files-from="$project_files_list" "$basepace_projects" "$sequencer_dir" # --dry-run
-)
-
-
-
-```
-
 
 
 # Notes
