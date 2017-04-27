@@ -82,6 +82,7 @@ This step might take a while, so its advised to run this from within `screen` on
 # ID of the project we are interested in
 project_ID="NS17-03"
 
+# run the transfer script
 /ifs/data/molecpathlab/scripts/transfer_BaseSpace_to_quicksilver.sh "$project_ID" "$basepace_dir"
 
 # unmount your BaseSpace directory when finished
