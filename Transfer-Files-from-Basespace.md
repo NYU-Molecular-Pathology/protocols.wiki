@@ -17,17 +17,19 @@ basemount --unmount "${basepace_dir}/"
 
 ```
 
-# Transfer Files from Basespace
+# Overview
 
-This workflow will show you how to mount your BaseSpace account on the HPC server so you can copy files (Projects and Runs) from your BaseSpace account to the server storage for processing. 
+If the Next-Seq DNA sequencer is set to demultiplex its run data with the BaseSpace Cloud app, then the final demultiplexed fastq files need to be transferred back to the phoenix server for further analysis.
+
+This workflow will show you how to mount a BaseSpace account on the HPC server so you can copy these files. 
 
 BaseMount Help Page:
 
 https://help.basespace.illumina.com/articles/descriptive/introduction-to-basemount/
 
 Before you start:
-- log into your Basespace account in a web browser
-- make sure your account has loaded the associated group that has your desired projects
+- in a web browser, log into the Basespace account holding the runs to be transferred
+- if applicable, make sure the Basespace account has loaded the associated group that has your desired projects
   - e.g. if your project is under your Personal account, then switch to your Personal account in BaseSpace before you start
 
 # Loading BaseMount
