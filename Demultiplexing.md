@@ -11,6 +11,8 @@ ProjectID="<put_the_ID_here>"
 /ifs/data/molecpathlab/scripts/demultiplex-archer.sh "$ProjectID"
 ```
 
+[[Archer Sample Sheet](https://raw.githubusercontent.com/NYU-Molecular-Pathology/protocols/master/samplesheets/Archer/SampleSheet.csv)]
+
 # Overview
 
 Next-Gen Sequencing outputs raw base call files (.bcl) for each lane in the flow cell. These need to be converted into [FASTQ format](https://en.wikipedia.org/wiki/FASTQ_format) (.fastq) and the reads for each sample separated. This process is called 'demultiplexing', and can be run once sequencing has finished. 
@@ -41,7 +43,9 @@ drwxrws---  3 pinnej01 molecpathlab 7761 Mar 28 15:35 NS17-02
 
 # Setup
 
-A samplesheet file is required to demultiplex a run; it should have been prepared during sequencing setup, and is usually titled `SampleSheet.csv`.  This file needs to be present in the `Data/Intensities/BaseCalls` directory for the run, for example:
+A samplesheet file is required to demultiplex a run; it should have been prepared during sequencing setup, and is usually titled `SampleSheet.csv`.  An example sample sheet file for an Archer run can be found [here](https://raw.githubusercontent.com/NYU-Molecular-Pathology/protocols/master/samplesheets/Archer/SampleSheet.csv) (right-click & Save As).
+
+This sample sheet file needs to be present in the `Data/Intensities/BaseCalls` directory for the run, for example:
 
 ```bash
 /ifs/data/molecpathlab/quicksilver/NS17-02/Data/Intensities/BaseCalls/SampleSheet.csv
