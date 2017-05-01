@@ -110,6 +110,8 @@ code/run_samplesheet.py samplesheets/IT17-18.tsv -pq
 ```
 -----
 
+![Should look something like this](https://cloud.githubusercontent.com/assets/10505524/25589875/3f0a8a70-2e7c-11e7-8e1d-0d631abf9e29.png)
+
 ### Manual Method
 If you don't want to use a samplesheet to run the analysis, you can run each step yourself by calling the desired scripts, followed by the ID's of the analyses to be run. 
 
