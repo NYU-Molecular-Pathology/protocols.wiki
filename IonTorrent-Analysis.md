@@ -1,6 +1,7 @@
 # Synopsis
 
 ```
+# change to the pipeline's directory
 cd /ifs/data/molecpathlab/IonTorrent_reporter/pipeline
 
 # check for runs
