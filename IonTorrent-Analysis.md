@@ -1,3 +1,37 @@
+# Synopsis
+
+```
+cd /ifs/data/molecpathlab/IonTorrent_reporter/pipeline
+
+# check for runs
+code/get_server_run_list.sh
+
+# Make a Sample sheet
+echo -e "<analysis_ID_1>\t<analysis_ID_2>" > samplesheets/<analysis_ID>.tsv
+
+# Check your Sample sheet
+cat samplesheets/<analysis_ID>.tsv
+
+
+# download run data
+code/run_samplesheet.py samplesheets/<analysis_ID>.tsv -d
+
+# annotate VCF files
+code/run_samplesheet.py samplesheets/<analysis_ID>.tsv -aq
+
+# wait for jobs to finish...
+
+# creat reports & snapshots
+code/run_samplesheet.py samplesheets/<analysis_ID>.tsv -pq
+
+# manually review in CyberDuck
+
+# mail the results if it looks good
+code/mail_analysis_report.sh <analysis_ID_1> <analysis_ID_2>
+```
+
+
+
 # Setup
 First, change to the directory holding the IonTorrent analysis reporting pipeline
 
@@ -110,11 +144,34 @@ code/mail_analysis_report.sh Auto_user_SN2-269-IT17-18-1_325_353 Auto_user_SN2-2
 # Notes
 - File download steps are always run in the current terminal session and may take several minutes to complete. Output messages may not immediately be visible. As such, it is a good idea to run in `screen`, or be sure that you do not terminate the current session or process while the download is running. 
 
-- The reporting pipeline currently requires Python 2.7. To check if you have Python 2.7 loaded, run this command:
+- The reporting pipeline currently requires Python 2.7. If you try to run it without using Python 2.7, you'll probably get errors like this:
+```
+Running pipeline with the following parameters:
+
+Traceback (most recent call last):
+  File "code/run_samplesheet.py", line 37, in <module>
+    print "Samplesheet file: {:>29}".format(samplesheet_file)
+ValueError: zero length field name in format
+
+```
+
+- To check if you have Python 2.7 loaded, run this command:
 ```
 python --version
 ```
-- If you don't have Python 2.7 loaded, run this command, then exit the Terminal, log back in, and check again
+- For example: 
+```
+# GOOD
+$ python --version
+Python 2.7.3
+```
+
+```
+# BAD
+$ python --version
+Python 2.6.6
+```
+- If you don't have Python 2.7 loaded, run this command to set it to automatically load on login, then exit the Terminal, log back in, and check again:
 ```
 echo 'module load python/2.7' >> ~/.bashrc
 ```
