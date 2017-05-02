@@ -9,6 +9,11 @@ ProjectID="<put_the_ID_here>"
 
 # Archer
 /ifs/data/molecpathlab/scripts/demultiplex-archer.sh "$ProjectID"
+
+
+# wait for jobs to finish...
+# update the run index
+/ifs/data/molecpathlab/scripts/sequencer_index.py
 ```
 
 [[Archer Sample Sheet](https://raw.githubusercontent.com/NYU-Molecular-Pathology/protocols/master/samplesheets/Archer/SampleSheet.csv)]
@@ -101,3 +106,11 @@ In the `Data/Intensities/BaseCalls/Unaligned` directory for the run you should f
 
 Also in this directory, you will find files with names like `bcl2fastq.217.sh.o387612`. These are log files for your demultiplexing qsub jobs. Each one contains program output messages, including error messages. If something goes wrong, always check these files first. You can open them in any text editor (such as Notepad or TextEdit), or print them to the terminal screen with the `cat` command. 
 
+## Update Index
+
+An index of all runs that have been demultiplexed on phoenix is kept at `/ifs/data/molecpathlab/quicksilver/run_index/index.csv`
+
+When you are done demultiplexing, you should re-build the index by running the following command:
+```
+/ifs/data/molecpathlab/scripts/sequencer_index.py
+```
