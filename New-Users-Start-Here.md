@@ -19,6 +19,16 @@ If you are using Windows, you can log into the cluster over [ssh](https://en.wik
 - If you are unable to use the [.msi](https://the.earth.li/~sgtatham/putty/latest/w32/putty-0.68-installer.msi) installer, just download the .exe files for the required programs ([putty.exe](https://the.earth.li/~sgtatham/putty/latest/w32/putty.exe) and [puttygen.exe](https://the.earth.li/~sgtatham/putty/latest/w32/puttygen.exe), or just get them all in the [.zip](https://the.earth.li/~sgtatham/putty/latest/w32/putty.zip)).
 - make sure to generate your public and private ssh keys with `puttygen` as described [here](https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Generating_an_SSH_Key_Pair_Using_PuTTYgen) and save the files to your personal drive.
 
+When you log in with PuTTY, be sure to set your Authentication to use the ssh key you generated, and Save you session configuration for later usage.
+
+![putty_config](https://cloud.githubusercontent.com/assets/10505524/25639851/6e17b1d2-2f5b-11e7-82fe-465689329c7d.PNG)
+
+![putty_auth](https://cloud.githubusercontent.com/assets/10505524/25639857/76ef459a-2f5b-11e7-9465-ec6265542b84.PNG)
+
+Once your logged in, it should look like this:
+
+![putty_terminal](https://cloud.githubusercontent.com/assets/10505524/25639862/7dd519de-2f5b-11e7-8086-c67af1d79e62.PNG)
+
 ## Mac
 If you are using OS X (macOS), you can use the built-in Terminal. 
 - generate your ssh key as described [here](https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Generating_an_SSH_Key_Pair_on_a_Unix-like_System)
@@ -35,7 +45,7 @@ ssh <your_username_here>@phoenix.med.nyu.edu
 ### WinSCP
 You can use a program like [WinSCP](https://winscp.net/eng/download.php) to easily transfer files to the cluster (download copied [here](https://github.com/stevekm/useful-bins/tree/master/WinSCP) as well). 
 
-You will still need to use the ssh key you generated with PuTTY previously.
+Note that you will need to use the ssh key you generated with PuTTY previously.
 
 After installing WinSCP, you can set up your connection to phoenix:
 ![winscp_login](https://cloud.githubusercontent.com/assets/10505524/25639434/e9bdaf78-2f59-11e7-8a16-019a9cb08832.PNG)
