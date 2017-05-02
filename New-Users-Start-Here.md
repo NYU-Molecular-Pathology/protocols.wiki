@@ -14,7 +14,7 @@ It is advised that all users review the official HPC setup and usage guide:
 
 https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Setting_Up
 
-If you are using Windows, you can log into the cluster over [ssh](https://en.wikipedia.org/wiki/Secure_Shell) using [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). 
+If you are using Windows, you can log into the cluster over [ssh](https://en.wikipedia.org/wiki/Secure_Shell) using [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). If you are unable to use the [.msi](https://the.earth.li/~sgtatham/putty/latest/w32/putty-0.68-installer.msi) installer, just download the .exe files for the required programs ([putty.exe](https://the.earth.li/~sgtatham/putty/latest/w32/putty.exe) and [puttygen.exe](https://the.earth.li/~sgtatham/putty/latest/w32/puttygen.exe), or just get them all in the [.zip](https://the.earth.li/~sgtatham/putty/latest/w32/putty.zip)).
 
 If you are using OS X (macOS), you can use the built-in Terminal app with `ssh`, using the following command:
 
