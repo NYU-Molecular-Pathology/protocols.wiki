@@ -1,6 +1,6 @@
 **To get started using the phoenix compute server, check out the [[New User's Page|New-Users-Start-Here]]**
 
-# Locations:
+# Server Locations
 
 The parent directory for clinical files
 
@@ -25,7 +25,6 @@ Directory for IonTorrent 50 Gene Panel data & analysis
 ```bash
 /ifs/data/molecpathlab/IonTorrent_reporter/
 ```
-
 
 Directory for scripts:
 
