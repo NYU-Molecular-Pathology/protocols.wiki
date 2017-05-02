@@ -1,3 +1,5 @@
+**To get started using the phoenix compute server, check out the [[New User's Page|New-Users-Start-Here]]**
+
 # Locations:
 
 The parent directory for clinical files
