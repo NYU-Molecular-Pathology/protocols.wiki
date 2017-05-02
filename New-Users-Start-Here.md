@@ -4,7 +4,7 @@ In order to get an account on the NYULMC HPC cluster, follow the instructions he
 
 https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Requesting_Access_to_the_Cluster
 
-Send the information specified to the HPC admins; #hpc_admins@nyumc.org
+Email the information specified to the HPC admins at `#hpc_admins@nyumc.org`
 
 https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Setting_Up
 
