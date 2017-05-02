@@ -6,9 +6,13 @@ https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Requesting_Access_t
 
 Email the information specified to the HPC admins at `#hpc_admins@nyumc.org`
 
-https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Setting_Up
+
 
 # Getting Setup on the Cluster 
+
+It is advised that all users review the official HPC setup and usage guide:
+
+https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Setting_Up
 
 If you are using Windows, you can log into the cluster over [ssh](https://en.wikipedia.org/wiki/Secure_Shell) using [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). 
 
