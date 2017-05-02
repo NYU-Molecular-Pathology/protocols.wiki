@@ -16,7 +16,7 @@ ProjectID="<put_the_ID_here>"
 /ifs/data/molecpathlab/scripts/sequencer_index.py
 ```
 
-[[Archer Sample Sheet Template](https://raw.githubusercontent.com/NYU-Molecular-Pathology/protocols/master/samplesheets/Archer/SampleSheet.csv)]
+[[Archer Sample Sheet Template](https://raw.githubusercontent.com/NYU-Molecular-Pathology/protocols/master/samplesheets/Archer/SampleSheet.csv)] [[NGS580 Sample Sheet Template](https://raw.githubusercontent.com/NYU-Molecular-Pathology/protocols/master/samplesheets/NGS580/SampleSheet.csv)]
 
 # Overview
 
