@@ -75,3 +75,15 @@ Assuming you've already got your [HPC account set up](https://genome.nyumc.org/h
 ------
 
 Some more downloads for commonly used desktop software can be found [here](https://github.com/stevekm/useful-bins).
+
+# Setting up Python
+Many of our scripts use Python version 2.7. However, the current default version of Python for users on phoenix is 2.6. In order to ensure that the correct version of Python is being used, users should add the entry `module load python/2.7` to their `~/.bashrc` file (create it if it doesn't already exist), and make sure that `~/.bashrc` is being loaded by the file `~/.bash_profile`. 
+
+Run this simple script to accomplish all of these things:
+```
+/ifs/data/molecpathlab/scripts/setup_user_python.sh
+```
+After running the script, you will need to completely exit from your terminal session, and log back in. After you've logged back in, run this command to verify that you're using Python version 2.7 or 2.7.3:
+```
+python --version
+```
