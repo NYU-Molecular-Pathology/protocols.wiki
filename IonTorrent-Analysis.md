@@ -8,7 +8,7 @@ cd /ifs/data/molecpathlab/IonTorrent_reporter/pipeline
 code/get_server_run_list.sh
 
 # Make a Sample sheet
-echo -e "<analysis_ID_1>\t<analysis_ID_2>" > samplesheets/<analysis_ID>.tsv
+code/make_samplesheet.py -p <analysis_ID_1> -p <analysis_ID_2> -n <analysis_ID>
 
 # Check your Sample sheet
 cat samplesheets/<analysis_ID>.tsv
@@ -50,32 +50,52 @@ code/get_server_run_list.sh
 ### Make a Sample sheet
 If you want to process several runs easily, you can make a sample sheet. Paired analyses should go on the same line (tab-separated), unpaired analyses go on separate lines. 
 
-You can use a command like this to make a tab-separated sample sheet:
+You can use the samplesheet creation script to make a tab-separated sample sheet:
 ```
-echo -e "<analysis_ID_1>\t<analysis_ID_2>" > samplesheets/<analysis_ID>.tsv
+code/make_samplesheet.py -p <analysis_ID_1> -p <analysis_ID_2> -n <analysis_ID>
 ```
 
------
-#### Example
-For example, to make a sample sheet for the pair of analyses `Auto_user_SN2-269-IT17-18-1_325_353` and `Auto_user_SN2-270-IT17-18-2_326_354`, you can use this command:
-```
-echo -e "Auto_user_SN2-269-IT17-18-1_325_353\tAuto_user_SN2-270-IT17-18-2_326_354" > samplesheets/IT17-18.tsv
-```
------
+You should check your sample sheet with the `cat` command to make sure it looks right:
 
-### Check your Sample sheet
-Check that it looks correct with the `cat` command:
 ```
 $ cat samplesheets/<analysis_ID>.tsv
 ```
 
+
 -----
 #### Example
-To check the samplesheet `samplesheets/IT17-18.tsv`, you would run this:
+For example, to make a sample sheet for the pair of analyses `Auto_user_SN2-271-IT17-19-1_327_355` and `Auto_user_SN2-272-IT17-19-2_329_356`, you can use this command:
+
 ```
-$ cat samplesheets/IT17-18.tsv
-Auto_user_SN2-269-IT17-18-1_325_353	Auto_user_SN2-270-IT17-18-2_326_354
+$ code/make_samplesheet.py -p Auto_user_SN2-271-IT17-19-1_327_355 -p Auto_user_SN2-272-IT17-19-2_329_356 -n IT17-19
+Single IDs:
+[]
+Paired IDs:
+['Auto_user_SN2-271-IT17-19-1_327_355', 'Auto_user_SN2-272-IT17-19-2_329_356']
+New samplesheet file:
+samplesheets/IT17-19.tsv
 ```
+To check the samplesheet `samplesheets/IT17-19.tsv`, you would run this:
+```
+$ cat samplesheets/IT17-19.tsv
+Auto_user_SN2-271-IT17-19-1_327_355	Auto_user_SN2-272-IT17-19-2_329_356
+```
+To make a sample sheet that includes non-paired analysis runs, simply add the single analysis ID's without any flags:
+```
+$ code/make_samplesheet.py -p Auto_user_SN2-271-IT17-19-1_327_355 -p Auto_user_SN2-272-IT17-19-2_329_356 -n mixed_runs Auto_user_SN2-231-IT16-056-1_290_319 SN2-211-IT16-048-2_11-08-2016_300
+Single IDs:
+['Auto_user_SN2-231-IT16-056-1_290_319', 'SN2-211-IT16-048-2_11-08-2016_300']
+Paired IDs:
+['Auto_user_SN2-271-IT17-19-1_327_355', 'Auto_user_SN2-272-IT17-19-2_329_356']
+New samplesheet file:
+samplesheets/mixed_runs.tsv
+
+$ cat samplesheets/mixed_runs.tsv
+Auto_user_SN2-231-IT16-056-1_290_319
+SN2-211-IT16-048-2_11-08-2016_300
+Auto_user_SN2-271-IT17-19-1_327_355	Auto_user_SN2-272-IT17-19-2_329_356
+```
+
 -----
 
 ### Run your Sample Sheet
