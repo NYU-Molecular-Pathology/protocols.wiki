@@ -15,7 +15,7 @@ https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Setting_Up
 
 ## Windows
 If you are using Windows, you can log into the cluster over [ssh](https://en.wikipedia.org/wiki/Secure_Shell) using [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). 
-- If you are unable to use the [.msi](https://the.earth.li/~sgtatham/putty/latest/w32/putty-0.68-installer.msi) installer, just download the .exe files for the required programs ([putty.exe](https://the.earth.li/~sgtatham/putty/latest/w32/putty.exe) and [puttygen.exe](https://the.earth.li/~sgtatham/putty/latest/w32/puttygen.exe), or just get them all in the [.zip](https://the.earth.li/~sgtatham/putty/latest/w32/putty.zip)).
+- Some of the lab computers will not allow you to install PuTTY with the [.msi](https://the.earth.li/~sgtatham/putty/latest/w32/putty-0.68-installer.msi) installer; if that is the case for you, then download the .exe files for the required programs ([putty.exe](https://the.earth.li/~sgtatham/putty/latest/w32/putty.exe) and [puttygen.exe](https://the.earth.li/~sgtatham/putty/latest/w32/puttygen.exe). Or, get them all in the [.zip](https://the.earth.li/~sgtatham/putty/latest/w32/putty.zip)).
 - make sure to generate your public and private ssh keys with `puttygen` as described [here](https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Generating_an_SSH_Key_Pair_Using_PuTTYgen) and save the files to your personal drive.
 
 When you log in with PuTTY, be sure to set your Authentication to use the ssh key you generated, and Save you session configuration for later usage.
