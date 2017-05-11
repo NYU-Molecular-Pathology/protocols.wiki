@@ -15,7 +15,8 @@ https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Setting_Up
 
 ## Windows
 If you are using Windows, you can log into the cluster over [ssh](https://en.wikipedia.org/wiki/Secure_Shell) using [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). 
-- Some of the lab computers will not allow you to install PuTTY with the [.msi](https://the.earth.li/~sgtatham/putty/latest/w32/putty-0.68-installer.msi) installer; if that is the case for you, then download the .exe files for the required programs ([putty.exe](https://the.earth.li/~sgtatham/putty/latest/w32/putty.exe) and [puttygen.exe](https://the.earth.li/~sgtatham/putty/latest/w32/puttygen.exe). Or, get them all in the [.zip](https://the.earth.li/~sgtatham/putty/latest/w32/putty.zip)).
+- The easiest way to install PuTTY is the [.msi](https://the.earth.li/~sgtatham/putty/latest/w32/putty-0.68-installer.msi) installer. 
+  - However, some of the lab computers will not allow this; if that is the case for you, then download the .exe files for the required programs ([putty.exe](https://the.earth.li/~sgtatham/putty/latest/w32/putty.exe) and [puttygen.exe](https://the.earth.li/~sgtatham/putty/latest/w32/puttygen.exe). Or, get them all in the [.zip](https://the.earth.li/~sgtatham/putty/latest/w32/putty.zip)).
 - make sure to generate your public and private ssh keys with `puttygen` as described [here](https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Generating_an_SSH_Key_Pair_Using_PuTTYgen) and save the files to your personal drive.
 
 When you log in with PuTTY, be sure to set your Authentication to use the ssh key you generated, and Save you session configuration for later usage.
@@ -71,8 +72,7 @@ Assuming you've already got your [HPC account set up](https://genome.nyumc.org/h
 
 <img width="642" alt="screen shot 2017-03-25 at 5 36 15 pm" src="https://cloud.githubusercontent.com/assets/10505524/24327685/b740cea8-11a5-11e7-981c-ca0331f10d03.png">
 
-------
-
+## More Download Locations
 Some more downloads for commonly used desktop software can be found [here](https://github.com/stevekm/useful-bins).
 
 # Setting up Python
