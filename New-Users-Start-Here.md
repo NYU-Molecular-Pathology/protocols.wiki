@@ -1,6 +1,5 @@
 # Getting an HPC Account
-
-In order to get an account on phoenix, the NYULMC High Performance Computing cluster, follow the instructions here: 
+All data-processing takes place on phoenix, the NYULMC High Performance Computing cluster. Follow the instructions here in order to get an account: 
 
 https://genome.nyumc.org/hpcf/wiki/Manual:Cluster_User_Guide#Requesting_Access_to_the_Cluster
 
