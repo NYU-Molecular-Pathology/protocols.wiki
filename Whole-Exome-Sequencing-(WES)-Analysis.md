@@ -19,13 +19,13 @@ The directory names shown here will be used as the 'project ID' for subsequent s
 # Start a new WES Analysis
 
 ```bash
-/ifs/data/molecpathlab/scripts/start_NGS580_WES_analysis.sh <project ID>
+/ifs/data/molecpathlab/scripts/NGS580/start_NGS580_WES_analysis.sh <project ID>
 ```
 
 For example:
 
 ```bash
-/ifs/data/molecpathlab/scripts/start_NGS580_WES_analysis.sh NS17-03
+/ifs/data/molecpathlab/scripts/NGS580/start_NGS580_WES_analysis.sh NS17-03
 ```
 
 This will run the Whole Exome Sequencing pipeline on the run. Please wait (several minutes) while the pipeline submits all sample jobs to the compute cluster. 
@@ -35,11 +35,11 @@ This will run the Whole Exome Sequencing pipeline on the run. Please wait (sever
 Once the initial analysis is done, some further downstream analysis can be done. Use this script:
 
 ```bash
-/ifs/data/molecpathlab/scripts/downstream_NGS580_WES_analysis.sh <project ID>/<analysis results directory>
+/ifs/data/molecpathlab/scripts/NGS580/downstream_NGS580_WES_analysis.sh <project ID>/<analysis results directory>
 ```
 
 For example:
 
 ```bash
-/ifs/data/molecpathlab/scripts/downstream_NGS580_WES_analysis.sh NS17-03/RUN_4
+/ifs/data/molecpathlab/scripts/NGS580/downstream_NGS580_WES_analysis.sh NS17-03/RUN_4
 ```
