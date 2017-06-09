@@ -1,3 +1,4 @@
+- right-click and Save As the desired samplesheet template file
 
 [[Archer Sample Sheet Template](https://raw.githubusercontent.com/NYU-Molecular-Pathology/protocols/master/samplesheets/Archer/SampleSheet.csv)] 
 
