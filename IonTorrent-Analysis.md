@@ -1,3 +1,8 @@
+__The latest documentation on running the IonTorrent pipeline should be found on the [pipeline's repo here](https://github.com/stevekm/reportIT)__
+
+The following instructions may not be up to date with the current best practices. 
+----
+
 # Synopsis
 
 ```
