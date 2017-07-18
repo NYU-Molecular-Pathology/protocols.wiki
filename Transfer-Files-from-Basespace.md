@@ -17,6 +17,8 @@ basemount --unmount "${basepace_dir}/"
 
 ```
 
+- __NOTE:__ Your HPC user account may need to be a member of the `fuse` user group for `basemount` to work; contact the HPC admins about this if you get permissions errors when trying to use `basemount`
+
 # Overview
 
 If the Next-Seq DNA sequencer is set to demultiplex its run data with the BaseSpace Cloud app, then the final demultiplexed fastq files need to be transferred back to the phoenix server for further analysis.
