@@ -23,3 +23,11 @@ To run the script outside of those timeframes, you should run the command shown 
 . $HOME/.profile; . $HOME/.bash_profile; /ifs/data/molecpathlab/scripts/automatic-demultiplex.sh >> /ifs/data/molecpathlab/scripts/cron/log/cron.log 2>&1
 
 ```
+
+The current implementation of this script depends on the presence of a samplesheet in the following location:
+
+```
+/ifs/data/molecpathlab/quicksilver/to_be_demultiplexed
+```
+
+Sample sheets with the correct naming scheme (`*-SampleSheet.csv`) will be used to try and start demultiplexing for the run matching the ID given in the name (e.g. `170717_NB501073_0017_AH52FLBGX3-SampleSheet.csv` for run `170717_NB501073_0017_AH52FLBGX3`).
