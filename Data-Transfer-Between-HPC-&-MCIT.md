@@ -18,6 +18,14 @@ $ mount mnt/research.nyumc.org/research/smith-research-lab/
 
 Now, the `mnt` directory at the location where you ran the command will contain the path to the MCIT storage
 
+To copy files, you should use `rsync` like this:
+
+```
+rsync --dry-run -vhrtP source_dir target_dir
+```
+
+Where `source_dir` is the path to the directory you want to copy, and `target_dir` is the location to copy it to. Run it first with the `--dry-run` option to make sure it looks correct, then run it again without `--dry-run` to start the actual copying. Might be a good idea to run this from within `screen`.
+
 # MCIT Location Paths
 
 Note that the path to a location on MCIT storage can be written different ways, depending on the protocol being used to access it. The following are equivalent:
